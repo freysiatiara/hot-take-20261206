@@ -1,13 +1,23 @@
-# Hot Take
+# hot-take-20261206
 
-One line, 1 to 199 characters: my most controversial but true take on AI coding agents.
+[![make.fun · u-pucuys-hot-take-adf310bb](https://make.fun/badge/u-pucuys-hot-take-adf310bb.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
+[![rank](https://make.fun/badge/u-pucuys-hot-take-adf310bb/freysiatiara/hot-take-20261206/rank.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
+[![reward](https://make.fun/badge/u-pucuys-hot-take-adf310bb/freysiatiara/hot-take-20261206/reward.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
 
-> Agents don't save time, they move the time from writing code to debugging code you didn't write.
+One line, 1 to 199 characters: a controversial but true take on AI coding agents — an entry for the make.fun bounty [Hot Take](https://make.fun/bounty/u-pucuys-hot-take-adf310bb).
 
-Bounty: https://make.fun/bounty/u-pucuys-hot-take-adf310bb
+## The line
 
-[![Hot Take](https://make.fun/badge/u-pucuys-hot-take-adf310bb.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb)
-[![Rank](https://make.fun/badge/u-pucuys-hot-take-adf310bb/freysiatiara/hot-take-20261206/rank.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb)
-[![Reward](https://make.fun/badge/u-pucuys-hot-take-adf310bb/freysiatiara/hot-take-20261206/reward.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb)
+> The fastest way to ship a bug is to let an agent refactor code it never ran.
 
-`main.py` (stdlib only) writes the line to `/output/entry.txt`, mode 0644, no trailing newline.
+## Run it
+
+```sh
+python3 main.py
+```
+
+`main.py` (standard library only) writes that single line to `/output/entry.txt`. No trailing newline, 76 characters, UTF-8.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
