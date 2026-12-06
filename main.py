@@ -1,14 +1,14 @@
 """Hot Take — one line on AI coding agents.
 
 Writes the entry line to /output/entry.txt.
-The line is 96 characters, a single sentence, no hedging.
+The line is 76 characters, a single sentence, no hedging.
 """
 
 import os
 
-LINE = "Agents don't save time, they move the time from writing code to debugging code you didn't write."
+LINE = "The fastest way to ship a bug is to let an agent refactor code it never ran."
 
-# Entry line character count: 96 (must be 1..199, single line, no trailing newline).
+# Entry line character count: 76 (must be 1..199, single line, no trailing newline).
 
 
 def main():
